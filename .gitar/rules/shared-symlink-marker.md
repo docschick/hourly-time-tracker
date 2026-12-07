@@ -1,1 +1,0 @@
-../../rules/shared-symlink-marker.md
